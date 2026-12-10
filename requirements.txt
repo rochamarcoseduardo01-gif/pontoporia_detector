@@ -1,0 +1,11 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+torch>=2.5.1
+torchvision>=0.20.1
+torchaudio>=2.5.1
+ultralytics>=8.0.0
+sahi>=0.11.18
+PyYAML>=6.0
+Pillow>=10.0.0
+tqdm>=4.66.0
+git+https://github.com/facebookresearch/sam2.git
