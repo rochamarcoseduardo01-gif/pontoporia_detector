@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36334592/README.md)
 # Protocolo de Detecção Automatizada de *Pontoporia blainvillei* em Vídeos de VANTs (SAM2 + YOLOv8m + SAHI)
 
 [![License: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-green.svg)](https://opensource.org/licenses/MIT)
